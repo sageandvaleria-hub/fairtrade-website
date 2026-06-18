@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project ArbiGone – Fairtrade Consulting</title>
+
+<!-- ============================================
+     TO DO: Adjust ArbiGone two‑column margins.
+     Current issue: .container padding (1.5rem)
+     constrains the form too much on the sides.
+     Tried: .arbigone-layout.container { padding:
+     0.3rem; } – helped but not enough.
+     Next step: try negative margins on the
+     section wrapper, or switch to a dedicated
+     .arbigone-container class with its own
+     padding.
+     ============================================ -->
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Inter, sans-serif; color: #1a2a3a; line-height:1.6; }
+    .container { max-width:1200px; margin:0 auto; padding:0 1.5rem; }
+    .site-header { background:white; border-bottom:1px solid #e0e0e0; position:sticky; top:0; z-index:100; }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; max-width:1200px; margin:0 auto; padding:0.8rem 1.5rem; }
+    .logo img { height:72px; }
+    .nav-links { display:flex; list-style:none; gap:2rem; }
+    .nav-links a { font-weight:500; color:#1a2a3a; text-decoration:none; }
+    .nav-links a:hover { color:#b22222; }
+    .nav-cta { background:#b22222; color:white!important; padding:0.5rem 1.2rem; border-radius:8px; }
+    .page-banner { background:#1a2a3a; color:white; padding:3rem 1.5rem; text-align:center; }
+    .page-banner h1 { font-size:2.2rem; }
+    .arbigone-layout { display:flex; flex-wrap:wrap; gap:3rem; align-items:flex-start; padding-top:3rem; padding-bottom:3rem; }
+    .arbigone-text { flex:1 1 400px; max-width:500px; min-width:280px; }
+    .arbigone-text h2 { margin-bottom:1rem; }
+    .arbigone-text ol { padding-left:1.2rem; line-height:1.8; margin:1rem 0; }
+    .free-badge { background:#fef9e7; border-left:4px solid #e67e22; padding:1rem; margin-top:1.5rem; }
+    .arbigone-form-column { flex:1 1 400px; max-width:500px; min-width:280px; }
+    .arbigone-form-wrapper { border:1px solid #ddd; border-radius:12px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,0.08); background:white; }
+    .arbigone-form-wrapper iframe { width:100%; height:700px; border:none; display:block; }
+    .site-footer { background:#1a2a3a; color:white; padding:3rem 0 1.5rem; margin-top:3rem; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:2rem; max-width:1200px; margin:0 auto; padding:0 1.5rem; }
+    .footer-col h4 { color:#e67e22; margin-bottom:1rem; }
+    .footer-col a, .footer-col p { color:#ccc; font-size:0.9rem; text-decoration:none; }
+    .footer-bottom { text-align:center; padding-top:1.5rem; margin-top:2rem; border-top:1px solid #333; color:#888; font-size:0.85rem; }
+    @media (max-width:900px) {
+      .arbigone-layout { flex-direction:column; align-items:center; }
+      .arbigone-text, .arbigone-form-column { max-width:100%; flex:auto; }
+      .arbigone-form-wrapper iframe { height:600px; }
+    }
+    @media (max-width:768px) {
+      .nav-links { display:none; }
+      .footer-grid { grid-template-columns:1fr; }
+    }
+    /* Reduce container padding for the two-column section */
+    .arbigone-layout.container {
+      padding-left: 0.1rem;
+      padding-right: 0.1rem;
+    }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><img src="assets/fairtrade-logo.png" alt="Fairtrade Consulting Logo"></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="what-we-do.html">What We Do</a></li>
+        <li><a href="arbigone.html">Project ArbiGone</a></li>
+        <li><a href="privacy.html">Data Protection</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="arbigone.html" class="nav-cta">Submit a Claim</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner">
+    <h1>Project ArbiGone</h1>
+    <p style="font-size:1.3rem; opacity:0.9;">We Bury Arbitrary Charges.</p>
+  </section>
+
+  <section>
+    <div class="container arbigone-layout">
+      <div class="arbigone-text">
+        <h2>You May Be Owed a Refund</h2>
+        <p>Every day at Nigerian ports, freight forwarders, importers, and clearing agents are forced to pay charges that were never agreed upon or approved. Peak Season Surcharge. SLAC. Container deposits that never return. Demurrage caused by terminal delays. These are illegal — and fully recoverable.</p>
+        <p><strong>You paid not because you wanted to, but because your cargo would not be released otherwise.</strong> That is economic duress, and Nigerian courts have said it is unlawful.</p>
+        <p>The Nigerian Shippers' Council recovered over ₦197 billion in 2025. An estimated ₦500 billion+ remains unclaimed.</p>
+        <h3 style="margin-top:1.5rem;">How It Works</h3>
+        <ol>
+          <li><strong>Submit Your Evidence</strong> — Snap your debit note, receipt, or protest email and upload it. Two minutes.</li>
+          <li><strong>We Audit</strong> — Fairtrade verifies the charge against Shippers' Council rules and prepares a claim brief.</li>
+          <li><strong>You Get Represented</strong> — Our legal partner takes on meritorious cases on a no‑win, no‑fee basis.</li>
+        </ol>
+        <div class="free-badge"><strong>Is this free?</strong> Yes. Fairtrade charges you nothing. We are paid a fixed service fee by our legal partners. You only pay if your claim succeeds — and only a pre‑agreed percentage of what is recovered.</div>
+      </div>
+      <div class="arbigone-form-column">
+        <h3 style="text-align:center; margin-bottom:1rem;">Submit Your Claim Now</h3>
+        <div class="arbigone-form-wrapper">
+          <iframe src="https://script.google.com/macros/s/AKfycby6jJvN53WQr_zAm04xsae55rBYS2ztaU1Zd2Ob4biaW9RFJ39oo3--FhXZxpbnqjc/exec" title="ArbiGone Claim Form" scrolling="yes"></iframe>
+        </div>
+        <p style="text-align:center; margin-top:0.5rem;"><a href="https://script.google.com/macros/s/AKfycby6jJvN53WQr_zAm04xsae55rBYS2ztaU1Zd2Ob4biaW9RFJ39oo3--FhXZxpbnqjc/exec" target="_blank">Open form in new tab &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#f4f6f9; padding:3rem 0;">
+    <div class="container" style="max-width:800px;">
+      <h2 style="text-align:center;">Frequently Asked Questions</h2>
+      <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+        <summary style="font-weight:600; cursor:pointer;">What charges can I recover?</summary>
+        <p style="margin-top:0.5rem;">Peak Season Surcharge (PSS), Shipping Line Agency Charge (SLAC), container deposits that were never returned, demurrage caused by terminal delays, unapproved terminal handling/storage fees, and arbitrary groupage/deconsolidation charges.</p>
+      </details>
+      <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+        <summary style="font-weight:600; cursor:pointer;">How long does it take?</summary>
+        <p style="margin-top:0.5rem;">We review within 5 working days. Legal timelines vary depending on the shipping line's response.</p>
+      </details>
+      <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+        <summary style="font-weight:600; cursor:pointer;">Will the shipping line retaliate?</summary>
+        <p style="margin-top:0.5rem;">We batch claims together. Your identity is protected, and our legal partner can obtain court orders preventing blacklisting.</p>
+      </details>
+      <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+        <summary style="font-weight:600; cursor:pointer;">Do I need a lawyer?</summary>
+        <p style="margin-top:0.5rem;">Not initially. Fairtrade prepares your claim. If it qualifies, we connect you with our legal partner on a no‑win, no‑fee basis.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col"><h4>Fairtrade Consulting</h4><p>Leveling the playing field for consumers across Nigeria's key industries.</p></div>
+    <div class="footer-col"><h4>Quick Links</h4><a href="about.html">About Us</a><br><a href="what-we-do.html">What We Do</a><br><a href="arbigone.html">Project ArbiGone</a><br><a href="privacy.html">Data Protection</a></div>
+    <div class="footer-col"><h4>Contact</h4><p>info@fairtradeconsulting.ng</p><p>+234 [your number]</p></div>
+    <div class="footer-col"><h4>Follow Us</h4><a href="#">LinkedIn</a><br><a href="#">Twitter</a><br><a href="#">Instagram</a></div>
+  </div>
+  <div class="footer-bottom">&copy; 2025 Fairtrade Consulting. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
